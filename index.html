@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="coastal-day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strada Fleet — Boutique Pacific Coast Car Rental</title>
+  <meta name="description" content="Direct curbside car rental in San Francisco and Monterey with transparent flat-rate trip pricing, electric and grand touring vehicles, and instant digital key pickup.">
+  <script>
+    (function(){try{var t=localStorage.getItem('sf_theme_v1');if(t==='coastal-day'||t==='tarmac-night'||t==='sandstone-tour'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Martian+Mono:wght@400;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Strada Fleet Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="8"></circle>
+            <path d="M9 15 L12 8 L15 15"></path>
+            <line x1="10.2" y1="13" x2="13.8" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Strada Fleet</span>
+          <span class="brand-sub">San Francisco · SFO Curbside</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="#fleet">Fleet</a>
+        <a href="#calculator">Rate Calculator</a>
+        <a href="#routes">Coastal Routes</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+      <div class="theme-bar" role="group" aria-label="Theme finish">
+        <button type="button" class="theme-btn" data-theme-pick="coastal-day" aria-pressed="true"><span class="dot dot-coastal" aria-hidden="true"></span>Coastal</button>
+        <button type="button" class="theme-btn" data-theme-pick="tarmac-night" aria-pressed="false"><span class="dot dot-tarmac" aria-hidden="true"></span>Tarmac</button>
+        <button type="button" class="theme-btn" data-theme-pick="sandstone-tour" aria-pressed="false"><span class="dot dot-sandstone" aria-hidden="true"></span>Sandstone</button>
+      </div>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav" aria-label="Mobile sections">
+          <a href="#fleet"><span>01 Fleet Lineup</span><span class="mono">4 Classes</span></a>
+          <a href="#calculator"><span>02 Trip Rate Calculator</span><span class="mono">Live Quote</span></a>
+          <a href="#routes"><span>03 Coastal Routes</span><span class="mono">CA Hwy 1</span></a>
+          <a href="#reserve"><span>04 Instant Reservation</span><span class="mono">Curbside</span></a>
+        </nav>
+        <div class="mobile-themes" role="group" aria-label="Mobile theme">
+          <button type="button" class="theme-btn" data-theme-pick="coastal-day" aria-pressed="true"><span class="dot dot-coastal" aria-hidden="true"></span>Coastal</button>
+          <button type="button" class="theme-btn" data-theme-pick="tarmac-night" aria-pressed="false"><span class="dot dot-tarmac" aria-hidden="true"></span>Tarmac</button>
+          <button type="button" class="theme-btn" data-theme-pick="sandstone-tour" aria-pressed="false"><span class="dot dot-sandstone" aria-hidden="true"></span>Sandstone</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker mono">SFO Terminal Curbside · SoMa Garage</div>
+          <h1 class="hero-title">Drive the coast without rental counter friction.</h1>
+          <p class="hero-lead">
+            Spec-locked grand tourers, long-range EVs, and AWD coastal SUVs delivered straight to your terminal curb or Townsend Street bay—with exact itemized rates and unlimited California miles.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#calculator">Calculate Trip Rate</a>
+            <a class="btn btn-secondary" href="#fleet">Explore Fleet</a>
+          </div>
+          <div class="telemetry-strip">
+            <div class="tele-cell"><span class="tele-val tabular">42 Cars</span><span class="tele-lbl">Exact model guaranteed</span></div>
+            <div class="tele-cell"><span class="tele-val tabular">3 Min</span><span class="tele-lbl">Digital key curbside</span></div>
+            <div class="tele-cell"><span class="tele-val">$0 Extra</span><span class="tele-lbl">Second driver included</span></div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img data-img="gt_sedan" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="720" alt="Metallic silver-blue grand touring sports sedan parked along a Pacific Coast Highway stone overlook at golden hour">
+          <figcaption class="mono">
+            <span>2026 Grand Touring Fleet</span>
+            <span>Unlimited CA Miles</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="fleet" class="section section-alt">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="mono" style="color:var(--accent);">01 / Spec-Locked Fleet</div>
+            <h2 class="sec-title">You get the exact car you book.</h2>
+            <p class="sec-desc">Filter by driving style and load any vehicle directly into the live trip rate calculator. <strong id="fleetCount" class="tabular">4 vehicles available</strong>.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter vehicle class">
+            <button type="button" class="filter-pill" data-fleet-filter="all" aria-pressed="true">All Classes</button>
+            <button type="button" class="filter-pill" data-fleet-filter="gt" aria-pressed="false">Grand Touring</button>
+            <button type="button" class="filter-pill" data-fleet-filter="ev" aria-pressed="false">Electric</button>
+            <button type="button" class="filter-pill" data-fleet-filter="suv" aria-pressed="false">SUV &amp; Coastal</button>
+            <button type="button" class="filter-pill" data-fleet-filter="hatch" aria-pressed="false">City Compact</button>
+          </div>
+        </div>
+
+        <div class="fleet-grid">
+          <article class="car-card" data-car-cat="gt">
+            <img class="car-photo" data-img="gt_sedan" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="720" alt="Silver-blue grand touring sports sedan overlooking the Pacific coast">
+            <div class="car-body">
+              <div class="car-top">
+                <div>
+                  <span class="mono" style="color:var(--accent);">Grand Touring · AWD</span>
+                  <h3 class="car-name">Alfa Giulia Veloce Touring</h3>
+                </div>
+                <div class="car-rate">
+                  <span class="car-price tabular">$108</span>
+                  <span class="mono">/ day</span>
+                </div>
+              </div>
+              <div class="spec-pills">
+                <span class="spec-pill">5 Seats</span>
+                <span class="spec-pill">3 Suitcases</span>
+                <span class="spec-pill">280 HP Turbo</span>
+                <span class="spec-pill">Apple CarPlay</span>
+              </div>
+              <div class="car-foot">
+                <button type="button" class="btn btn-secondary" style="width:100%;" data-pick-car="gt">Load Into Rate Calculator &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-car-cat="ev">
+            <img class="car-photo" data-img="ev_fastback" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="540" alt="Matte pearl-white electric fastback sedan inside a concrete architectural garage">
+            <div class="car-body">
+              <div class="car-top">
+                <div>
+                  <span class="mono" style="color:var(--accent);">Electric · 320 Mi Range</span>
+                  <h3 class="car-name">Polestar 2 Long Range EV</h3>
+                </div>
+                <div class="car-rate">
+                  <span class="car-price tabular">$84</span>
+                  <span class="mono">/ day</span>
+                </div>
+              </div>
+              <div class="spec-pills">
+                <span class="spec-pill">5 Seats</span>
+                <span class="spec-pill">NACS + CCS Adapter</span>
+                <span class="spec-pill">90% Charge at Pickup</span>
+                <span class="spec-pill">Panoramic Glass</span>
+              </div>
+              <div class="car-foot">
+                <button type="button" class="btn btn-secondary" style="width:100%;" data-pick-car="ev">Load Into Rate Calculator &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-car-cat="suv">
+            <img class="car-photo" data-img="coastal_suv" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="540" alt="Dark slate-olive luxury AWD SUV parked on a California coastal pine road">
+            <div class="car-body">
+              <div class="car-top">
+                <div>
+                  <span class="mono" style="color:var(--accent);">SUV &amp; Coastal · AWD</span>
+                  <h3 class="car-name">Volvo XC60 Coastal AWD</h3>
+                </div>
+                <div class="car-rate">
+                  <span class="car-price tabular">$118</span>
+                  <span class="mono">/ day</span>
+                </div>
+              </div>
+              <div class="spec-pills">
+                <span class="spec-pill">5 Seats</span>
+                <span class="spec-pill">4 Large Bags</span>
+                <span class="spec-pill">Roof Rack Ready</span>
+                <span class="spec-pill">Pilot Assist</span>
+              </div>
+              <div class="car-foot">
+                <button type="button" class="btn btn-secondary" style="width:100%;" data-pick-car="suv">Load Into Rate Calculator &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-car-cat="hatch">
+            <img class="car-photo" data-img="city_hatch" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="540" alt="Racing-green compact European hatchback parked on a sunlit San Francisco street">
+            <div class="car-body">
+              <div class="car-top">
+                <div>
+                  <span class="mono" style="color:var(--accent);">City Compact · 38 MPG</span>
+                  <h3 class="car-name">Mini Cooper S City Hatch</h3>
+                </div>
+                <div class="car-rate">
+                  <span class="car-price tabular">$68</span>
+                  <span class="mono">/ day</span>
+                </div>
+              </div>
+              <div class="spec-pills">
+                <span class="spec-pill">4 Seats</span>
+                <span class="spec-pill">2 Carry-Ons</span>
+                <span class="spec-pill">Hill-Hold Assist</span>
+                <span class="spec-pill">Easy Curb Park</span>
+              </div>
+              <div class="car-foot">
+                <button type="button" class="btn btn-secondary" style="width:100%;" data-pick-car="hatch">Load Into Rate Calculator &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="mono" style="color:var(--accent);">02 / Interactive Trip Rate &amp; Coverage Calculator</div>
+            <h2 class="sec-title">Every dollar itemized before you book.</h2>
+            <p class="sec-desc">Configure your vehicle, pickup location, duration (automatic 10% weekly discount for 7+ days), coverage tier, and touring gear.</p>
+          </div>
+        </div>
+
+        <div class="calc-layout">
+          <div class="panel">
+            <div class="field-group">
+              <div class="group-label"><span>1. Vehicle Model</span><span class="mono">Exact Match</span></div>
+              <div class="opt-grid">
+                <button type="button" class="opt-btn" data-calc-vehicle="gt" aria-pressed="true">Alfa Giulia Veloce<span>$108/day · Grand Touring</span></button>
+                <button type="button" class="opt-btn" data-calc-vehicle="ev" aria-pressed="false">Polestar 2 Long Range EV<span>$84/day · 320 Mi Range</span></button>
+                <button type="button" class="opt-btn" data-calc-vehicle="suv" aria-pressed="false">Volvo XC60 Coastal AWD<span>$118/day · Midsize SUV</span></button>
+                <button type="button" class="opt-btn" data-calc-vehicle="hatch" aria-pressed="false">Mini Cooper S City Hatch<span>$68/day · City Compact</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>2. Pickup &amp; Return Location</span><span class="mono">Curbside or Bay</span></div>
+              <div class="opt-grid-3">
+                <button type="button" class="opt-btn" data-calc-loc="soma" aria-pressed="false">SoMa Garage<span>$0 · 480 Townsend</span></button>
+                <button type="button" class="opt-btn" data-calc-loc="sfo" aria-pressed="true">SFO Curbside<span>+$18 terminal handoff</span></button>
+                <button type="button" class="opt-btn" data-calc-loc="monterey" aria-pressed="false">Monterey Drop<span>+$65 one-way coastal</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>3. Rental Duration</span><span class="mono">7+ Days = 10% Off</span></div>
+              <div class="days-bar">
+                <button type="button" class="day-pill tabular" data-calc-days="1" aria-pressed="false">1 Day</button>
+                <button type="button" class="day-pill tabular" data-calc-days="3" aria-pressed="true">3 Days</button>
+                <button type="button" class="day-pill tabular" data-calc-days="5" aria-pressed="false">5 Days</button>
+                <button type="button" class="day-pill tabular" data-calc-days="7" aria-pressed="false">7 Days</button>
+                <button type="button" class="day-pill tabular" data-calc-days="10" aria-pressed="false">10 Days</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>4. Protection &amp; Collision Waiver</span><span class="mono">Zero Surprise Deductibles</span></div>
+              <div class="opt-grid-3">
+                <button type="button" class="opt-btn" data-calc-cov="basic" aria-pressed="false">State Minimum<span>+$0/day · Use own policy</span></button>
+                <button type="button" class="opt-btn" data-calc-cov="cdw" aria-pressed="true">Zero-Deductible CDW<span>+$22/day · Most chosen</span></button>
+                <button type="button" class="opt-btn" data-calc-cov="full" aria-pressed="false">Glass, Tire &amp; Roadside<span>+$34/day · Full peace</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>5. Touring Add-Ons</span><span class="mono">Toggle Any</span></div>
+              <div class="addon-grid">
+                <button type="button" class="addon-toggle" data-calc-addon="seat" aria-pressed="false"><span>Child Safety Seat</span><span class="mono">+$12/day</span></button>
+                <button type="button" class="addon-toggle" data-calc-addon="rack" aria-pressed="false"><span>Roof Surf / Ski Rack</span><span class="mono">+$15/day</span></button>
+                <button type="button" class="addon-toggle" data-calc-addon="toll" aria-pressed="true"><span>Prepaid FasTrak Pass</span><span class="mono">+$14/trip</span></button>
+                <button type="button" class="addon-toggle" data-calc-addon="driver" aria-pressed="true"><span>Second Driver</span><span class="mono">Included</span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="receipt-card" aria-live="polite">
+            <div class="mono receipt-total-label">Estimated Out-The-Door Total</div>
+            <div id="receiptTotal" class="receipt-total tabular">$458.40</div>
+            <p id="receiptSub" class="receipt-sub">Alfa Giulia Veloce Touring · 3 Days · Unlimited CA Miles</p>
+            <ul id="receiptLines" class="receipt-lines"></ul>
+            <a href="#reserve" class="btn btn-primary" style="width:100%;">Lock Rate &amp; Proceed to Reservation &darr;</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="routes" class="section section-alt">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="mono" style="color:var(--accent);">03 / Curated Pacific Drives</div>
+            <h2 class="sec-title">Built for California roads, stocked with offline maps.</h2>
+          </div>
+        </div>
+        <div class="route-grid">
+          <article class="route-card">
+            <span class="mono" style="color:var(--accent);">148 Miles · 3.5 Hrs</span>
+            <h3>Highway 1 to Big Sur</h3>
+            <p>Depart SFO southbound via Half Moon Bay, Pigeon Point, and Bixby Creek Bridge. Best paired with the Alfa Giulia Veloce or Volvo XC60 AWD.</p>
+          </article>
+          <article class="route-card">
+            <span class="mono" style="color:var(--accent);">112 Miles · Round Trip</span>
+            <h3>Napa &amp; Sonoma Valley Loop</h3>
+            <p>Cross the Golden Gate with prepaid FasTrak tolls, cruise Silverado Trail, and recharge at St. Helena fast chargers in the Polestar 2 EV.</p>
+          </article>
+          <article class="route-card">
+            <span class="mono" style="color:var(--accent);">74 Miles · Half Day</span>
+            <h3>Marin Headlands &amp; Point Reyes</h3>
+            <p>Tight coastal switchbacks and cliffside pullouts made effortless in the Mini Cooper S City Hatch with hill-hold assist.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="mono" style="color:var(--accent);">04 / Direct Curbside Reservation</div>
+            <h2 class="sec-title">Hold your exact vehicle in 30 seconds.</h2>
+          </div>
+        </div>
+        <div class="reserve-grid">
+          <div class="panel">
+            <div class="mono" style="color:var(--accent);margin-bottom:10px;">Locked Quote Summary</div>
+            <div class="locked-brief">
+              <strong id="lockedVehicle" style="display:block;font-family:var(--font-display);font-size:1.08rem;">Alfa Giulia Veloce Touring (Grand Touring)</strong>
+              <span id="lockedMeta" style="display:block;font-size:0.86rem;color:var(--fg-muted);margin:4px 0 8px;">3 day(s) · SFO Airport Curbside · Zero-Deductible CDW</span>
+              <span class="mono" style="color:var(--fg-muted);">Estimated Total: </span>
+              <strong id="lockedTotal" class="tabular" style="color:var(--accent);font-size:1.1rem;">$458.40</strong>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--fg-muted);">
+              No counter lines or upsell desks. Present your driver's license on mobile check-in and unlock your vehicle curbside via digital key. Free cancellation up to 24 hours before pickup.
+            </p>
+          </div>
+
+          <form id="reserveForm" class="panel" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="rName">Primary Driver Full Name</label>
+                <input id="rName" name="name" type="text" placeholder="Elena Vance" required>
+              </div>
+              <div class="field">
+                <label for="rEmail">Confirmation Email</label>
+                <input id="rEmail" name="email" type="email" placeholder="elena@example.com" required>
+              </div>
+              <div class="field">
+                <label for="rDate">Pickup Date</label>
+                <input id="rDate" name="date" type="date" value="2027-01-15" required>
+              </div>
+              <div class="field">
+                <label for="rFlight">Flight Number (Optional for SFO)</label>
+                <input id="rFlight" name="flight" type="text" placeholder="UA 842">
+              </div>
+              <div class="field field-full">
+                <label class="check-row" for="rAge">
+                  <input id="rAge" type="checkbox">
+                  <span>I confirm the primary driver is 25+ years old and holds a valid physical driver's license.</span>
+                </label>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Vehicle Hold &amp; Generate Booking Code</button>
+              </div>
+            </div>
+            <div id="resErr" class="msg-box msg-err" role="alert" hidden></div>
+            <div id="resOk" class="msg-box msg-ok" role="status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--fg);font-family:var(--font-display);">Strada Fleet</strong> · 480 Townsend St, San Francisco, CA 94107 · (415) 555-0194
+      </div>
+      <div>
+        desk@stradafleet.example · Open Daily 06:00–23:00 PST
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
